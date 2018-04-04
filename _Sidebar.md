@@ -1,2 +1,1 @@
-* Introduction
-* Installation
+<a href="https://internetdefenseleague.org"><img src="https://internetdefenseleague.org/images/badges/final/shield_badge.png" alt="Member of The Internet Defense League"/></a>
